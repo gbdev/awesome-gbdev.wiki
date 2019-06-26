@@ -10,9 +10,9 @@ This page serves as the Community wiki, providing some information about the gbd
 - [Twitter]()
 - [Discord chat]()
 - [Instagram profile]()
-- [Website]()
 
 ## Moderation team
+
 
 ## Honorary members
 
