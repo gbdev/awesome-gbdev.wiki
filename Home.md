@@ -1,3 +1,4 @@
+# Community wiki
 
 This page serves as the Community wiki, providing some information about the gbdev community living in the Discord server, at IRC and generally around our socials.
 
