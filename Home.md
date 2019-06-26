@@ -1,7 +1,17 @@
 
-- [GBDEV website](https://gbdev.github.io/)
-- [Contribute](https://github.com/gbdev/awesome-gbdev/blob/master/CONTRIBUTING.md)
-- [Discord chat](https://discord.gg/gpBxq85)
-- [Community Wiki](community)
+This page serves as the Community wiki, providing some information about the gbdev community living in the Discord server, at IRC and generally around our socials.
 
+## Links
+
+- [GBDEV website](https://gbdev.github.io/)
+- [Contribute to our projects](https://gbdev.github.io/contribute.html)
+- [Discord chat](https://discord.gg/gpBxq85)
+- [Twitter]()
+- [Discord chat]()
+- [Instagram profile]()
+- [Website]()
+
+## Moderation team
+
+## Honorary members
 
