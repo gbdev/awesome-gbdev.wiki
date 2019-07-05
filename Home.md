@@ -56,4 +56,4 @@ Here is the list (in no particular order) of people which have been granted the 
 |Tauwasser||
 |endrift|mgba developer|
 |gekkio|[Game Boy Research](https://gekkio.fi/)|
-
+|byuu|higan developer|
