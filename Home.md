@@ -46,14 +46,14 @@ Here is the list (in no particular order) of people which have been granted the 
 
 |Name  | Nomination|
 |------|-------|
-|binji||
+|binji|[binjgb](https://github.com/binji/binjgb) developer|
 |DUO||
-|LIJI32|sameboy developer|
+|LIJI32|[SameBoy](https://github.com/LIJI32/SameBoy) developer|
 |Lord Nightmare||
 |eggboycolor||
 |PinoBatch||
 |Sanqui||
 |Tauwasser||
-|endrift|mgba developer|
-|gekkio|[Game Boy Research](https://gekkio.fi/)|
-|byuu|higan developer|
+|endrift|[mGBA](https://github.com/mgba-emu/mgba) developer|
+|gekkio|[Game Boy Research](https://gekkio.fi/), [mooneye-gb](https://github.com/Gekkio/mooneye-gb), ..|
+|byuu|[higan](https://byuu.org/emulation/higan/) developer|
