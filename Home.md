@@ -51,9 +51,10 @@ Here is the list (in no particular order) of people which have been granted the 
 |LIJI32|[SameBoy](https://github.com/LIJI32/SameBoy) developer|
 |Lord Nightmare||
 |eggboycolor||
-|PinoBatch||
+|PinoBatch|[144p Test Suite](https://github.com/pinobatch/240p-test-mini), _[Libbet and the Magic Floor](https://github.com/pinobatch/libbet)_, extensive NES work|
 |Sanqui||
 |Tauwasser||
 |endrift|[mGBA](https://github.com/mgba-emu/mgba) developer|
-|gekkio|[Game Boy Research](https://gekkio.fi/), [mooneye-gb](https://github.com/Gekkio/mooneye-gb), ..|
+|gekkio|[Game Boy Research](https://gekkio.fi/), [mooneye-gb](https://github.com/Gekkio/mooneye-gb), ...|
 |byuu|[higan](https://byuu.org/emulation/higan/) developer|
+|mattcurrie|[mealybug-tearoom-tests](https://github.com/mattcurrie/mealybug-tearoom-tests) and [mgbdis](https://github.com/mattcurrie/mgbdis) developer
