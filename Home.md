@@ -8,20 +8,20 @@ This page serves as the Community wiki, providing some information about the gbd
 
 ## Projects
 
-- [Awesome list](https://gbdev.github.io/list.html)
-- [Homebrew Hub](https://gbhh.avivace.com/)
-- [GB Archive](https://github.com/gb-archive)
+- [Awesome list](https://gbdev.github.io/list.html) -  Curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.
+- [Homebrew Hub](https://gbhh.avivace.com/) - Community-led attempt to collect, archive and save every unofficial game, homebrew, patch, hackrom for Game Boy produced by the community through decades of passionate work.
+- [GB Archive](https://github.com/gb-archive) - Library of Game Boy related software, hardware and literature. Aimed to mirror and preserve old and fragmented contributions from the last three decades.
 - [...GitHub Org](https://github.com/gbdev)
 
 ## Links
 
 - [GBDEV website](https://gbdev.github.io/)
+- [Discord chat](https://discord.gg/gpBxq85)
 - [CONTRIBUTION Guide](https://gbdev.github.io/contribute.html)
 - [Twitter](https://twitter.com/gb_things)
-- [Discord chat](https://discord.gg/gpBxq85)
 - [Instagram profile](https://instagram.com/gb_things)
 
-## Moderation team
+## Discord Moderation team
 
 This is our wonderful moderation team! Generally, you can use the `#meta` channel on Discord to discuss anything community related, but you can contact us privately too.
 
@@ -47,13 +47,13 @@ Here is the list (in no particular order) of people which have been granted the 
 |Name  | Nomination|
 |------|-------|
 |binji|[binjgb](https://github.com/binji/binjgb) developer|
-|DUO||
+|DUO|Historical gbdev contributions|
 |LIJI32|[SameBoy](https://github.com/LIJI32/SameBoy) developer|
-|Lord Nightmare||
-|eggboycolor||
+|Lord Nightmare|Historical gbdev contributions|
+|eggboycolor|Historical gbdev contributions|
 |PinoBatch|[144p Test Suite](https://github.com/pinobatch/240p-test-mini), _[Libbet and the Magic Floor](https://github.com/pinobatch/libbet)_, extensive NES work|
-|Sanqui||
-|Tauwasser||
+|Sanqui|Historical gbdev contributions|
+|Tauwasser|Historical gbdev contributions|
 |endrift|[mGBA](https://github.com/mgba-emu/mgba) developer|
 |gekkio|[Game Boy Research](https://gekkio.fi/), [mooneye-gb](https://github.com/Gekkio/mooneye-gb), ...|
 |byuu|[higan](https://byuu.org/emulation/higan/) developer|
