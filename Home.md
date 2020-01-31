@@ -53,7 +53,7 @@ Here is the list (in no particular order) of people which have been granted the 
 |eggboycolor|Historical gbdev contributions|
 |PinoBatch|[144p Test Suite](https://github.com/pinobatch/240p-test-mini), _[Libbet and the Magic Floor](https://github.com/pinobatch/libbet)_, extensive NES work|
 |Sanqui|Historical gbdev contributions|
-|Tauwasser|Historical gbdev contributions|
+|Tauwasser|Historical gbdev contributions and research|
 |endrift|[mGBA](https://github.com/mgba-emu/mgba) developer|
 |gekkio|[Game Boy Research](https://gekkio.fi/), [mooneye-gb](https://github.com/Gekkio/mooneye-gb), ...|
 |byuu|[higan](https://byuu.org/emulation/higan/) developer|
