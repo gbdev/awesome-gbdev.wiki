@@ -1,10 +1,21 @@
-# Community wiki
+# gbdev Community wiki
 
 This page serves as the Community wiki, providing some information about the gbdev community living in the Discord server, at IRC and generally around our socials.
 
-## Rules
-
 ## FAQ
+
+> Should I use C or ASM to develop for Game Boy?
+
+C performance on Game Boy is way worse than ASM but it offers a lower entry-barrier. Read more here: https://gbdev.github.io/to_c_or_not_to_c.html
+
+> Where can I learn to code in ASM for Game Boy?
+
+This will get you started: https://eldred.fr/gb-asm-tutorial/. Advanced topics are still work-in-progress.
+
+> What is the best emulator for gbdev?
+
+We recomend BGB (http://bgb.bircd.org/) . It's closed source but includes a powerful debugger. Runs on Linux via Wine.
+SameBoy (https://sameboy.github.io/) is very accurate, open source and includes debugging features, too.
 
 ## Projects
 
@@ -21,7 +32,16 @@ This page serves as the Community wiki, providing some information about the gbd
 - [Twitter](https://twitter.com/gb_things)
 - [Instagram profile](https://instagram.com/gb_things)
 
-## Discord Moderation team
+## Discord 
+
+
+### Rules
+
+- Stay on the topic of the channel
+- Be educated with everyone and don't insult/flame/whine
+- Don't link/spam/advertise other Discord servers and don't post discord invite links without first talking with a mod, describing its relevancy.
+
+### Moderation team
 
 This is our wonderful moderation team! Generally, you can use the `#meta` channel on Discord to discuss anything community related, but you can contact us privately too.
 
@@ -37,7 +57,7 @@ Mods marked with `*` are OPs on the #gbdev IRC channel on EFNet, too.
 
 We are **not** looking for new mods, at the moment. 
 
-## Honorary members
+### Honorary members
 
 There's a special *Guru* role on Discord, marked with the blue color. This serves to immediatly recognise honorable members of the community, having made a notorious and distinctive contribution.
 If you'd like to be nominated or would like to nominate someone, please get in touch privately, describing what you think is meaningful.
