@@ -14,7 +14,7 @@ This will get you started: https://eldred.fr/gb-asm-tutorial/. Advanced topics a
 
 > What is the best emulator for gbdev?
 
-We recomend BGB (http://bgb.bircd.org/) . It's closed source but includes a powerful debugger. Runs on Linux via Wine.
+We recomend BGB (https://bgb.bircd.org/) . It's closed source but includes a powerful debugger. Runs on Linux via Wine.
 SameBoy (https://sameboy.github.io/) is very accurate, open source and includes debugging features, too.
 
 ## Projects
